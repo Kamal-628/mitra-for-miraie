@@ -1,3 +1,17 @@
+## Clean (CL) fix by Kamal-628
+
+> **Original project:** [Mitra for MirAIe](https://github.com/midoreigh/mitra-for-miraie) by **midoreigh**. This is not my original project — all credit for Mitra goes to the original author. I only added the Clean setting and fixed a bug for my own Panasonic MirAIe AC.
+
+**What I (Kamal-628) added/fixed:**
+- Added a **Clean (self-clean / CL)** button at the bottom row: **Timer | Clean | Sleep**, in the same Mitra interface style.
+- Fixed the CL display bug: during Clean, Mitra wrongly showed the AC as ON in Cool mode with airflow; now it correctly shows **CL / Cleaning** (via the MirAIe `acec` field), with no airflow animation.
+- Clean is a one-time command — the AC runs one cleaning cycle and stops on its own.
+- Fixed **Room 0.0°** wrong display (invalid room temperature is now hidden).
+
+Tested on my own Panasonic MirAIe AC — CL display and room temperature show correctly.
+
+---
+
 <p align="center">
   <img src="docs/media/icon.png" width="128" height="128" alt="Mitra for MirAIe icon">
 </p>
