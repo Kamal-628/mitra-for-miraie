@@ -10,6 +10,10 @@
 
 Tested on my own Panasonic MirAIe AC — CL display and room temperature show correctly.
 
+### 📱 Download the Android APK (Clean fix)
+
+Anyone can download the ready-to-install APK from the [Releases page](https://github.com/Kamal-628/mitra-for-miraie/releases/latest) — download `Mitra-Clean-Fix-v2.apk`, open it on your Android phone, allow install if asked, and sign in with your Panasonic MirAIe account. If install over the old Mitra fails, uninstall the old Mitra first, then install this APK.
+
 ---
 
 <p align="center">
